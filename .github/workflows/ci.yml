@@ -32,7 +32,8 @@ jobs:
         run: mvn clean verify
 
       - name: SonarQube Scan
-        run: mvn sonar:sonar \
+        run: |
+          mvn sonar:sonar \
               -Dsonar.projectKey=shubham-dab_journal-app \
               -Dsonar.organization=shubham-dab \
               -Dsonar.host.url=https://sonarcloud.io \
